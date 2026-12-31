@@ -1,0 +1,2 @@
+*.xpi binary
+updates.json text eol=lf
