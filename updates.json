@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "allplus@localhost": {
+      "updates": [
+        {
+          "version": "0.2.2",
+          "update_link": "https://raw.githubusercontent.com/nnastasi/allplus-updates/main/allplus-0.2.2.xpi",
+          "update_hash": "sha256:9e5830436bcf054e0db88ef08c1b9e98b668360a15a422f689fff8a8e11338e1"
+        }
+      ]
+    }
+  }
+}
